@@ -97,3 +97,11 @@ cd server && .venv/bin/pytest -q test_offline.py     # no network; Claude replac
 - Meet captions mode and **Read names from Meet** read Meet's page, which Google changes. Fix the selectors in `extension/content.js` when they break.
 - Speakers are only You and Them. People on the prospect side are not told apart in audio mode. Captions mode shows Meet's speaker names.
 - Suggestions arrive as one block, not word by word. Measured on the sample call (2026-12-29): 8–11 s per update on Opus 5.5 at low effort ($0.02–0.03 each), 4–6 s on Haiku 5.5 (about $0.001 each). The questions were similar in quality.
+
+## How this was built
+
+I designed the architecture, data model, guardrails and evaluation, and built it with
+Claude Code as my pair programmer. Key design decisions:
+- API keys stay on a local server; the Chrome extension talks to it with a token and never calls the AI services directly.
+- One suggestion at a time, grounded in your own document library, so the person on the call isn't flooded.
+- A consent step before listening, and every value on the post-call deal sheet carries a quote you accept, edit or reject.
