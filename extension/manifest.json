@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Discovery Assistant",
+  "version": "0.1.0",
+  "description": "Live helper for sales discovery calls on Google Meet: prep brief, consent, live transcript, next questions, wrap-up.",
+  "permissions": ["sidePanel", "tabCapture", "storage", "tabs"],
+  "host_permissions": ["https://meet.google.com/*", "http://localhost/*", "http://127.0.0.1/*"],
+  "background": { "service_worker": "background.js" },
+  "side_panel": { "default_path": "sidepanel.html" },
+  "action": { "default_title": "Discovery Assistant" },
+  "content_scripts": [
+    { "matches": ["https://meet.google.com/*"], "js": ["content.js"], "run_at": "document_idle" }
+  ]
+}

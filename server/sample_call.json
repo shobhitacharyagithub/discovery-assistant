@@ -1,0 +1,30 @@
+{
+  "_note": "Fictional company and people, made up for testing.",
+  "company": "Cedar Ridge Medical Supply",
+  "website": "",
+  "attendees": [
+    {"name": "Dana Whitfield", "title": "VP Sales Operations"},
+    {"name": "Marcus Lee", "title": "IT Director"}
+  ],
+  "notes": "Inbound from website form. Mentioned 'messy Salesforce' and a new service team.",
+  "segments": [
+    {"speaker": "You", "t": 5, "text": "Thanks for making time, Dana and Marcus. Before I share anything, could you tell me what prompted you to reach out?"},
+    {"speaker": "Them", "t": 18, "text": "Sure. We've had Salesforce Sales Cloud for about six years, and honestly it's a mess. Reps keep their pipeline in spreadsheets because nobody trusts the data."},
+    {"speaker": "Them", "t": 34, "text": "We're also standing up a customer service team in March and we want them on Service Cloud, not on the shared inbox they use today."},
+    {"speaker": "You", "t": 50, "text": "Got it. When you say nobody trusts the data, what does that cost you today?"},
+    {"speaker": "Them", "t": 62, "text": "Forecast calls take half a day every week, and last quarter we missed the forecast by about eighteen percent. Our CEO is not happy."},
+    {"speaker": "You", "t": 80, "text": "How many people are using Salesforce right now?"},
+    {"speaker": "Them", "t": 86, "text": "About 120 sales users, and the service team would be another 40 people."},
+    {"speaker": "You", "t": 98, "text": "And Marcus, which other systems would this need to connect to?"},
+    {"speaker": "Them", "t": 105, "text": "NetSuite for orders and invoices, and we'd like order history visible on the account. We also have about 300,000 cases in Zendesk from the old team that need to come over."},
+    {"speaker": "You", "t": 130, "text": "Who else is involved in choosing a partner for this?"},
+    {"speaker": "Them", "t": 138, "text": "Our CFO, Priya Raman, signs anything over fifty thousand. Dana is running the project. We're talking to two other partners as well."},
+    {"speaker": "Them", "t": 152, "text": "To be honest, the last partner we used was expensive and left us with a lot of custom code nobody understands, so we're wary."},
+    {"speaker": "You", "t": 170, "text": "That's fair. Is there a budget set aside for this?"},
+    {"speaker": "Them", "t": 176, "text": "We've got roughly 150 to 200 thousand approved for this fiscal year, which ends in June."},
+    {"speaker": "You", "t": 190, "text": "And the service team goes live in March, so ideally Service Cloud is ready by then?"},
+    {"speaker": "Them", "t": 197, "text": "Yes, March 1st is the hard date. The Sales Cloud cleanup can follow."},
+    {"speaker": "You", "t": 210, "text": "Great. Would it help if I came back next week with a rough approach and a couple of references from similar clean-ups?"},
+    {"speaker": "Them", "t": 220, "text": "That works. Let's do Thursday. Marcus can send over our current org's setup audit before then."}
+  ]
+}
