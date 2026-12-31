@@ -1,5 +1,7 @@
 # Discovery Assistant
 
+[![tests](https://github.com/shobhitacharyagithub/discovery-assistant/actions/workflows/tests.yml/badge.svg)](https://github.com/shobhitacharyagithub/discovery-assistant/actions/workflows/tests.yml)
+
 A Chrome side panel that listens to a live Google Meet call and tells you what to say next. It follows the conversation as it happens and grounds its answers in your own documents. It is not connected to Salesforce or any CRM.
 
 ## What it's for
